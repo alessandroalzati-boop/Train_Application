@@ -1,0 +1,43 @@
+Train App DEMO - avvisi di terze parti
+
+Licenza del codice originale: Apache-2.0, con esclusioni indicate in
+THIRD_PARTY_NOTICES.md. Il testo integrale è incluso nel bundle Flutter come
+asset LICENSE.
+
+Material Icons by Google
+Fonte: https://github.com/google/material-design-icons
+Licenza: Apache-2.0
+Il subset Material Icons è incluso nei build Android e Web. Il testo integrale
+Apache-2.0 è in LICENSE. Il testo CC BY 4.0 ancora presente in
+materialicons_license.txt è dichiarato in quel file come storico e non
+applicabile a Material Icons.
+
+Roboto by Google Fonts
+Licenza ufficiale: SIL Open Font License 1.1 (OFL-1.1)
+Fonte e testo integrale: roboto_ofl_license.txt
+Nei build Android e Web controllati non risulta distribuito un file font
+Roboto separato; non si afferma quindi che l'app ridistribuisca il font.
+
+Flutter, Dart e pacchetti Pub
+Le licenze dei pacchetti usati sono riepilogate in THIRD_PARTY_NOTICES.md.
+Flutter genera NOTICES.Z per Android e NOTICES per Web; conservarli nei build.
+
+Componenti Android nativi
+Il release build usa Flutter embedding/engine, AndroidX, Kotlin, coroutines,
+ReLinker, Guava ListenableFuture e JSpecify. I metadati Maven verificati
+indicano Apache-2.0 per AndroidX, Kotlin, coroutines, ReLinker, Guava
+ListenableFuture e JSpecify. Flutter embedding/engine hanno la licenza e gli
+avvisi Flutter, inclusi in NOTICES.Z.
+
+Servizi e dati
+Questa versione offline non usa Transitous, OpenStreetMap, ViaggiaTreno o
+altri servizi di dati remoti.
+
+Icona applicazione
+Questa copia pubblica usa un'icona geometrica provvisoria, disegnata
+localmente con forme base senza immagini di terzi. L'originale generato con
+Gemini e le varianti derivate non sono inclusi nel repository; sono stati
+conservati in un backup locale esterno. I termini Gemini e i diritti di riuso
+di quelle immagini restano non verificati e non viene dichiarato alcun diritto
+di riutilizzo.
+Dettagli: ICON_ATTRIBUTION.md e THIRD_PARTY_NOTICES.md.
